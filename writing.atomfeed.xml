@@ -5,7 +5,7 @@
   <title>Scott Munro: Writing</title>
   <subtitle>creative writing posts</subtitle>
   <link href="https://scottnm.com/writing.atomfeed.xml" rel="self"/>
-  <link href="https://scottnm.com/pages/writing.html"/>
+  <link href="https://scottnm.com/indexes/writing.html"/>
   <icon>/site_images/icon/atomfeedicon.png</icon>
   <updated>2026-10-03T18:21:58.593872-07:00</updated>
   <id>urn:uuid:6266a279-77ec-4c15-b0ff-d0078b13ea50</id>
@@ -16,7 +16,7 @@
   <!-- FEED ENTRIES -->
   <entry>
     <title>Writing: Power Outage</title>
-    <link href="https://www.scottnm.com/pages/2026_10_03_power_outage/2026_10_03_power_outage.html" />
+    <link href="https://www.scottnm.com/pages/2026_10_03_power_outage.html" />
     <id>urn:uuid:c540a2e3-f3b0-4681-bb33-ca2179498811</id>
     <updated>2026-10-03T18:21:58.593872-07:00</updated>
     <summary>I wrote about being awake at 3AM during a wide power outage in Seattle.</summary>
@@ -35,7 +35,7 @@
   </entry>
   <entry>
     <title>Writing: Edge of Town</title>
-    <link href="https://www.scottnm.com/pages/2026_08_01_edge_of_town/2026_08_01_edge_of_town.html" />
+    <link href="https://www.scottnm.com/pages/2026_08_01_edge_of_town.html" />
     <id>urn:uuid:fa1883a3-75a9-40bb-b85b-538ea8196d38</id>
     <updated>2026-08-01T22:27:47.664480-07:00</updated>
     <summary>written for my creative writing class</summary>
@@ -89,7 +89,7 @@ growing bitter and refusing to be forgotten</p>]]></content>
   </entry>
   <entry>
     <title>Microfiction: A Humid Daydream</title>
-    <link href="https://www.scottnm.com/pages/2026_07_31_microfiction_a_humid_daydream/2026_07_31_microfiction_a_humid_daydream.html" />
+    <link href="https://www.scottnm.com/pages/2026_07_31_microfiction_a_humid_daydream.html" />
     <id>urn:uuid:a48f891b-85f4-42c9-906b-dc556a9533fa</id>
     <updated>2026-07-31T18:42:00.876836-07:00</updated>
     <summary>a short fiction piece I wrote in my creative writing class about daydreaming in humidity</summary>
@@ -109,7 +109,7 @@ growing bitter and refusing to be forgotten</p>]]></content>
   </entry>
   <entry>
     <title>2026 Japan Fair Haiku Contest Submission</title>
-    <link href="https://www.scottnm.com/pages/haiku2026/2026_05_24_japan_fair_haiku_contest_submission.html" />
+    <link href="https://www.scottnm.com/pages/2026_05_24_japan_fair_haiku_contest_submission.html" />
     <id>urn:uuid:c6c9f585-da14-4755-b7ca-c42752f4fd83</id>
     <updated>2026-05-24T19:20:13.974008-07:00</updated>
     <summary>My submissions for the 2025 Japan Fair Haiku Contest</summary>
@@ -154,7 +154,7 @@ the tree house<br>
   </entry>
   <entry>
     <title>2026 Japan Fair Haiku Contest Rejects</title>
-    <link href="https://www.scottnm.com/pages/haiku2026/2026_05_24_japan_fair_haiku_contest_rejects.html" />
+    <link href="https://www.scottnm.com/pages/2026_05_24_japan_fair_haiku_contest_rejects.html" />
     <id>urn:uuid:d9a2200d-94d5-4b8f-ae43-9c8215f8d848</id>
     <updated>2026-05-24T19:20:13.974008-07:00</updated>
     <summary>Rejected ideas for the 2026 Japan Fair Haiku Contest</summary>
@@ -201,7 +201,7 @@ an un-haunted house</p>
   </entry>
   <entry>
     <title>Short Story Flop: Companyon</title>
-    <link href="https://www.scottnm.com/pages/2026_05_17_short_story_flop_companyon/2026_05_17_short_story_flop_companyon.html" />
+    <link href="https://www.scottnm.com/pages/2026_05_17_short_story_flop_companyon.html" />
     <id>urn:uuid:f70ce218-0a1a-4db5-b451-b9f3cd4983bd</id>
     <updated>2026-05-17T11:40:35.916702-07:00</updated>
     <summary>A failed attempt at writing a short story for Anna Ladd's ChatGPO project</summary>
@@ -287,7 +287,7 @@ Best Wishes!<br/><span>    -Francis</span></p>
   </entry>
   <entry>
     <title>Kat Xmas Haiku Gift 2025</title>
-    <link href="https://www.scottnm.com/pages/xmas-2025/2025_12_23_kat_xmas_haiku_gift_2025.html" />
+    <link href="https://www.scottnm.com/pages/2025_12_23_kat_xmas_haiku_gift_2025.html" />
     <id>urn:uuid:01de7190-5346-4874-9fde-7a81e2e59e49</id>
     <updated>2025-12-22T16:00:00-08:00</updated>
     <summary>A christmas haiku for my friend Kat</summary>
@@ -306,7 +306,7 @@ even in a dream</p>
   </entry>
   <entry>
     <title>Eli Xmas Haiku Gift 2025</title>
-    <link href="https://www.scottnm.com/pages/xmas-2025/2025_12_23_eli_xmas_haiku_gift_2025.html" />
+    <link href="https://www.scottnm.com/pages/2025_12_23_eli_xmas_haiku_gift_2025.html" />
     <id>urn:uuid:5e23b2cf-cba4-44a3-804f-8bbaf7f02114</id>
     <updated>2025-12-22T16:00:00-08:00</updated>
     <summary>A christmas haiku for my friend Eli</summary>
@@ -325,7 +325,7 @@ a kindness to share</p>
   </entry>
   <entry>
     <title>2025 Japan Fair Haiku Contest Submission</title>
-    <link href="https://www.scottnm.com/pages/haiku2025/2025_06_01_japan_fair_haiku_contest_submission.html" />
+    <link href="https://www.scottnm.com/pages/2025_06_01_japan_fair_haiku_contest_submission.html" />
     <id>urn:uuid:a48c5acb-f582-4bb8-8087-fca68df0d771</id>
     <updated>2025-07-14T15:00:00-07:00</updated>
     <summary>My submissions for the 2025 Japan Fair Haiku Contest</summary>

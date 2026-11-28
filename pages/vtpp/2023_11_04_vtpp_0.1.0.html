@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="icon" href="/site_images/icon/favicon.ico" sizes="16x16">
+    <link rel="icon" href="/site_images/icon/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/site_images/icon/favicon.svg" sizes="any" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="alternate" type="application/rss+xml" href="/atomfeed.xml" title="RSS Feed">
+
+    <title>scottnm: VTPP v0.1.0</title>
+    <meta name="description" content="new project: Video-to-Private-Podcast">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <script data-goatcounter="https://scottnm.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+    <noscript>
+      <style>
+      .require-js {
+        display: none;
+      }
+      </style>
+    </noscript>
+    <style>
+    .fixed-top-button {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      z-index: 1000;
+
+      padding: 0px 0px;
+      background-color: rgba(0, 0, 0, 0);
+      border: none;
+      border-radius: 0;
+      cursor: pointer;
+    }
+    </style>
+  </head>
+
+  <body>
+    <header class="h-card vcard">
+      <div id="header-pane" class="section-with-buffer">
+        <div id="header-with-links-container">
+          <a class="home-btn u-url u-uid" href="/">
+            <h1 class="title-text p-name">Scott Munro</h1>
+            <svg class="title-icon u-photo" version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 437 460" width="20" height="20">
+              <path
+                id="favico-svg"
+                fill="currentColor"
+                fill-rule="evenodd"
+                d="m63.1 3.9l10.4 0.6 0.5 10.5h11v-11h11v11h56v-11h33v11h11v-4c0-2.2 0.2-4.7 0.5-5.5 0.4-1.3 6.8-1.5 98.5-1.5v11h23v11h11v-11h22v11h-11v22h11v-11h11v11h11v22h-11v33h11v-11h11v23h11v55h-11v44h-11v11h-11v-11h-5.5c-5.4 0-5.5 0-5.5 3 0 2.5 0.4 3 5.5 3.5v60h-9l-0.5-44.5h-14v33l-10.5 0.5v11l24 1v9l-24 1-1 107-9.5 0.5v-6c0-3.3-0.2-6.7-0.5-7.5-0.4-1.2-2.6-1.5-11.8-1.5-7.1 0.1-11.8 0.5-12.9 1.3-1.2 0.8-1.7 2.7-1.8 6.2 0 2.8 0.5 5.6 1.2 6.3 0.9 0.8 4.9 1.2 24.8 1.2v10h-4c-2.2 0-4.7 0.2-5.5 0.5-1.3 0.4-1.5 3.9-1.5 46.5h-13v-17.5c0-17.3 0-17.5-2.3-18-1.2-0.3-32.6-0.4-137.2 0l-1 35-10.5 0.5v-23c0-19.6-0.2-23.1-1.5-23.5-0.8-0.3-4-0.5-12.5-0.5v-10l24.5-0.5v-14h-24l-0.5 7c-0.5 6.9-0.5 7-3.5 7.3-1.7 0.2-4 0.1-7.5-0.8v-53c0-46.2-0.2-53.1-1.5-53.5-0.8-0.3-6.2-0.5-22.5-0.5v-10h26l-0.5-11.5-10.5-0.5v-33h5v22l14.5 0.5 1 44 45.5 0.5v11h-11v16c0 8.8 0.2 16.7 0.5 17.5 0.4 1.1 1.9 1.5 10.5 1.5l-0.5 13.5-10 1-0.3 15.5c-0.1 8.5 0 16.5 0.8 20l117.5-0.5 0.2-6.3c0.2-4.7 0.7-6.2 1.8-6.2 0.9 0 1.5-0.9 1.5-2.5 0-1.6-0.6-2.5-1.5-2.5-1.3 0-1.5-2.4-1.5-15.3 0-14-0.1-15.3-2-16.9-1.1-1-3.6-1.8-5.5-1.8-3.5 0-3.5 0-3-8.5l10.5-0.5-0.5-21.5-10.5-0.5v-13h47v-45h11v-22h-12v3c0 2.9-0.1 3-5 3-4.9 0-5-0.1-5-3 0-2.7 0.3-3 6-3v-55h-23v-11h-22v-11h-11v11h-33v-11h-22v11h-33v11h-22v11h-12v22h-22v11h-22v56h-9v-56h-13v-11h-11v-22h-22v-11h-11v-33h11l-0.5-22.5-10.5-0.5v-22h11v-11h-11v-11h11v-22h11v-11h-11v-33h33zm58.9 340.1v5h25c0-6.6-0.3-9.5-0.5-10.7-0.5-2.2-0.9-2.3-11.3-2.3-8.1 0.1-11 0.4-12 1.5-0.6 0.8-1.2 3.8-1.2 6.5zm162.9-2.7c0 3 0.5 5.7 1.3 6.4 0.9 0.9 4.8 1.2 13.3 1l12-0.2 0.5-12.5h-27zm-163 26.5c0 2.6 0.6 5.3 1.3 6 0.8 0.9 4.6 1.3 12 1.3 8.6 0 10.8-0.3 11.2-1.5 0.3-0.9 0.5-3.6 0.5-6v-4.5h-25zm162.9 1.8l0.2 5.4h27l-0.5-11.5c-18.6-0.3-24.7-0.1-25.5 0.2-1.1 0.3-1.4 1.9-1.2 5.9zm-137.8-159.6h138l-0.5 9.5-137.5 0.5zm-31.5 10c2.3 0 2.5 0.3 2.5 5.5 0 5.2-0.2 5.5-2.5 5.5-2.4 0-2.5-0.3-2.5-5.5 0-5.2 0.1-5.5 2.5-5.5zm14 16c5.4 0 5.5 0 5.5 3 0 3-0.1 3-5.5 3-5.5 0-5.5 0-5.5-3 0-3 0-3 5.5-3zm17.5 0h138v3c0 3-0.1 3-11 3v11h-34v-11h-50v11h-16c-16 0-16 0-16-2.2 0-1.3-0.4-3.8-0.8-5.6-0.7-3.1-0.9-3.2-5.5-3.2-4.6 0-4.7-0.1-4.7-3zm-5.6 11.2c3.6 0.3 4.1 0.6 4.3 3.1 0.2 2.6 0.1 2.7-4.7 2.7-4.6 0-5.1-0.2-5.2-2.3-0.1-1.3 0.2-2.7 0.7-3.1 0.5-0.4 2.7-0.6 4.9-0.4zm152.5 0c5.2 0.3 5.6 0.5 5.8 3.1 0.3 2.7 0.2 2.7-6.2 2.7-6.1 0-6.6-0.1-6.7-2.3-0.1-1.3 0.2-2.7 0.7-3.1 0.5-0.4 3.4-0.6 6.4-0.4zm-112.1 22.8h22.2v32h-35v-5c0-3.6-0.5-5.1-1.5-5.5-0.9-0.3-5.8-0.5-20.5-0.5v-10h35l0.5 10.5 13.5 0.5v-11l-13.5-0.5zm47.1 0h22l-0.5 10.5-5.5 0.5c-5.3 0.5-5.6 0.6-5.9 3.5-0.1 1.7 0 4 0.3 5.3 0.5 1.9 1.2 2.2 11.6 2.2v-11l33.5 0.5v9l-10.5 0.6c-5.8 0.4-10.9 0.7-11.3 0.8-0.4 0-0.7 2.4-0.7 10.1h-33zm-0.5 33.5l0.5 10.5h-24.5l0.1-5.2c0-2.9 0.1-5.4 0.2-5.6 0.1-0.1 5.5-0.1 23.7 0.3zm-36 35l0.5 8.5h-24l-0.2-3.8c-0.1-2.1 0.2-4.2 0.7-4.6 0.5-0.3 5.8-0.5 23-0.1zm46 0l0.5 8.5h-21l-0.2-3.9c-0.2-2.7 0.2-4.1 1.2-4.5 0.8-0.2 5.5-0.4 19.5-0.1zm-42.5 10.4l21.5 0.6 0.2 6c0.2 4.1-0.1 6.2-1 6.7-0.7 0.4-5.6 0.8-20.7 0.8zm65.9 0.1v14l-21.5-0.5-0.4-5.4c-0.2-3-0.1-6 0.2-6.8 0.5-1 3.2-1.3 21.7-1.3z" />
+            </svg>
+          </a>
+          <hr class="header-links-separator">
+          <a class="social-btn" href="/atomfeed.xml" title="subscribe via atom/rss feeds" rel="subscribe-rss" target="_blank">rss</a>
+          <span> | </span>
+          <a class="social-btn u-email" href="mailto:me@scottnm.com" rel="me" title="email me">email</a>
+          <span> | </span>
+          <a class="social-btn u-url" href="https://github.com/scottnm" rel="me" title="check out my OSS" target="_blank">oss</a>
+          <span> | </span>
+          <a class="social-btn" href="/links.html" rel="me" title="see all my links" target="_blank">elsewhere</a>
+        </div>
+      </div>
+      <button id="light-dark-button" class="require-js fixed-top-button"></button>
+    </header>
+    <main>
+      <article class="h-entry">
+        <h1 class="article-title p-name">VTPP v0.1.0</h1>
+
+        <span class="post-time-container"> [ <time class="dt-published post-time" datetime="2023-11-04T00:00:00">2023-11-04</time> ] </span>
+
+        <div class="e-content" id="post-content">
+          <p>I've been chipping away at a fun idea, and it's far enough along now that I feel like sharing it.</p>
+
+          <p>
+            For now, the name I've been using is "VTPP" (Video-to-Private-Podcast), and the concept is simple: it's a home server which periodically downloads videos from external source(s)<sup><a href="#footnote-1">[1]</a></sup>, strips the audio from those videos, and serves that audio in a
+            podcast feed accessible from my home network<sup><a href="#footnote-2">[2]</a></sup>.
+          </p>
+
+          <p>The server also supports downloading specific videos without subscribing to an entire video feed.</p>
+
+          <p>So far, all this has worked really well!</p>
+
+          <ul>
+            <li>The server itself does very little work, so I've been able to run it off a spare Raspberry Pi that was collecting dust.</li>
+
+            <li>There are more than a few YouTube channels where I only want to listen to the videos (usually during repeat watches/listens). It's nice to save power and turn off my phone screen while listening, which YouTube's current UI/UX/business policies prohibit without paying them.</li>
+
+            <li>
+              The size of the downloaded audio is more than manageable for my server's storage. Enough that I haven't bothered to worry about figuring out how to manage running out space in a smart<sup><a href="#footnote-3">[3]</a></sup>
+              way.
+            </li>
+
+            <li>I haven't been able to get most iOS podcast apps to connect to my home server, but I did find one that is really great so far: RSS Radio.</li>
+          </ul>
+
+          <p>
+            I don't yet intend to package this for anyone else to use or even to make the source available, but the concept is pretty simple to implement. If you like the idea, feel free to implement your own version! I'm not the idea police. No way I was the first one to think of this idea (I never
+            bothered checking...).
+          </p>
+
+          <p>Here are some screenshots of it working in action!</p>
+
+          <div class="grid-max-2col">
+            <div>
+              <img alt="VTPP feed in podcast app and episode being played" src="/site_images/demo_podcast.avif" style="display: block; margin-left: auto; margin-right: auto; max-width: 100%">
+            </div>
+            <div>
+              <p>Here's a quick demo of my phone playing an episode from the podcast feed.</p>
+            </div>
+            <div>
+              <img alt="an on-demand video being downloaded to the server and uploaded to the feed" src="/site_images/demo_download.avif" style="display: block; margin-left: auto; margin-right: auto; max-width: 100%">
+            </div>
+            <div>
+              <p>Here's a quick demo of me requesting a video be downloaded on-demand to my feed server from my phone, followed by the audio becoming available within the podcast feed on my phone.</p>
+            </div>
+            <div>
+              <img alt="server status report uploaded to a private discord server" src="/site_images/demo_discord.avif" style="display: block; margin-left: auto; margin-right: auto; max-width: 100%">
+            </div>
+            <div>
+              <p>
+                To make it easier to monitor the health of the server, I added Discord webhook support. If the server runs into trouble, it'll send error reports with logs to a private discord server I setup. And when new videos are successfully downloaded, I get a quick summary of what's been
+                downloaded.
+              </p>
+            </div>
+          </div>
+
+          <p>
+            <span id="footnote-1" class="footnote"> [1] currently, the only external source I've bothered to support is YouTube. The server is configured to look at the feeds of some explicitly listed YouTube channels and pull their latest videos. </span><br>
+            <span id="footnote-2" class="footnote"> [2] accessible from my home network and <em>only</em> from my home network i.e., by design, it's not exposed to the public internet. If I'm out and about, I'm not taking updates. </span><br>
+            <span id="footnote-3" class="footnote"> [3] currently, when I run out of space, the server stops attempting to fetch new videos and sends me a notification of the problem. </span><br>
+          </p>
+
+          <h2 id="problems-with-podcast-apps" class="section-title">Problems with podcast apps</h2>
+
+          <p>
+            As mentioned earlier, I haven't yet been able to get my home feed working with my longtime-preferred podcast app, "Overcast", or the "Apple Podcasts" app. These apps allow you to subscribe to user-provided feed URLs, but when I try to use the address of my home server it fails with a
+            non-specific error message saying it couldn't use the URL.
+          </p>
+
+          <p>
+            I still haven't quite figured out what the problem is, but I did spend a little time trying to investigate. Or rather, I spent a few days trying to capture the app's HTTPS traffic with Fiddler, and, when I couldn't get that to work, I ran out of ideas on how to gather data necessary to
+            investigate where/why fetching my feed was failing. Some suspicions I have include...
+          </p>
+
+          <ol>
+            <li>
+              I believe these apps probably do cert pinning. At the very least, I'm pretty sure this is why I wasn't able to Fiddler the HTTPS traffic, and it doesn't seem totally out of the realm of possibility that these apps require HTTPS authenticated feeds (which I haven't setup yet) and
+              possibly pin certs for a handful of well-known feed services.
+            </li>
+
+            <li>It's possible that these apps do some validation/sanitization of the user-provided URLs intended to guard against having the apps fetch data from malicious sources.</li>
+
+            <li>
+              It's possible that these apps don't handle URLs well using the hostname format I'm specifying. I've tried using addresses of the form <code>http://{hostname}:{port}/</code> and <code> http://{hostname}.local:{port}/</code> and neither seemed to make a difference.
+              <ul>
+                <li>Though it just occurs to me that I was always using and specifying a development port rather than the standard port 80 (HTTP) or 443 (HTTPS). Maybe I'll try exposing the server on port 80, omitting the port in the URL, and seeing if that changes anything.</li>
+              </ul>
+            </li>
+          </ol>
+
+          <h2 id="a-thought-on-security" class="section-title">A Thought on Security...</h2>
+
+          <p>I am not a programmer with a lot of security expertise, but I'd be remiss to not reflect on a possible (probable?) security gap that I haven't yet addressed.</p>
+
+          <p>That is...</p>
+          <ol>
+            <li>the feed is currently served via HTTP and not HTTPS.</li>
+
+            <li>the feed's address is my feed's hostname on the local network and not some reserved public internet name.</li>
+          </ol>
+
+          <p>
+            There's nothing preventing my phone from trying to reach this hostname on a network other than my home network, unexpectedly resolving the wrong host, and trying to talk to something/someone it shouldn't. Of course, the likelihood of this happening is minimal, and, in theory, the attack
+            surface is isolated to my podcast app (which is why I haven't frontloaded addressing it), but I'd still feel more comfortable knowing the security gap wasn't there at all.
+          </p>
+
+          <p>
+            I think the right way to fix it would probably be to expose the feed from an HTTPS endpoint with a cert that chains back to some trusted root. Or maybe I could get by using a self-signed cert that I keep secure and installing that self-signed cert on my phone. Maybe there's an even
+            further future where I could somehow setup some cert pinning such that only my self-signed cert would be trusted when trying to reach my feed (though I think that implies writing my own bespoke podcast app which is... uh... a little more work than I'm excited about).
+          </p>
+
+          <p>Guess that's a problem for future-me.</p>
+
+          <h2 id="future-improvements" class="section-title">Future Improvements</h2>
+
+          <p>Speaking of the future, while I'm comfortable with where this project is right now and may let it rest for a while there are a handful of features on my wish list that I'd like to address eventually:</p>
+
+          <ol>
+            <li>Make more of the feed's runtime behavior configurable from the web portal (i.e., managing currently subscribed channels and shared metadata)</li>
+
+            <li>Enable better management of the feeds from the web portal (i.e., deleting items from the feed that I no longer want/need)</li>
+
+            <li>Make setting up the server more "plug-n-play" with docker containers</li>
+
+            <li>Flagging some content to not be downloaded (e.g., YouTube shorts)</li>
+
+            <li>Setting up an automatic eviction policy for older downloads</li>
+          </ol>
+
+          <p>Here's to hoping I get around to this stuff!</p>
+
+          <p>Edit 12/13/2023: I got around to some of this stuff! Not all of it, but enough to mark a new <a href="/pages/vtpp/0.2.0/2023_12_13_vtpp_0.2.0.html">v0.2.0</a>. Check it out.</p>
+        </div>
+      </article>
+      <hr>
+      <div>
+        <p>This post is part of a series:</p>
+        <p>Next post: <a href="/pages/vtpp/2023_12_13_vtpp_0.2.0.html">VTPP v0.2.0</a></p>
+      </div>
+
+      <hr>
+
+      <footer>
+        <a class="footer-btn" href="/">
+          <span class="title-text" aria-labelledby="kthxbai-read" role="banner">kthxbai</span>
+          <svg class="title-icon" version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 437 460" width="20" height="20">
+            <use xlink:href="#favico-svg" />
+          </svg>
+        </a>
+        <span id="kthxbai-read" hidden>k, thanks, bye.</span>
+        <p>
+          <span class="deemph-text">All content is <a href="/content_policy.html">100% human-generated</a>. I hope that is self-evident.</span>
+        </p>
+      </footer>
+    </main>
+    <script defer>
+    const schemes = ["light dark", "dark", "light"];
+    const schemeIcons = ["🌓", "🌙", "☀️"];
+
+    const metaTag = document.querySelector('[name="color-scheme"]');
+    const lightDarkButton = document.getElementById("light-dark-button");
+    const savedScheme = localStorage.getItem("colorScheme") ?? schemes[0];
+
+    let schemeIndex = schemes.indexOf(savedScheme);
+    schemeIndex = schemeIndex >= 0 ? schemeIndex : 0;
+    const setScheme = (schIdx) => {
+      metaTag.setAttribute("content", schemes[schIdx]);
+      lightDarkButton.innerText = schemeIcons[schIdx];
+    };
+
+    setScheme(schemeIndex);
+
+    lightDarkButton.addEventListener("click", function () {
+      schemeIndex = (schemeIndex + 1) % schemes.length;
+      setScheme(schemeIndex);
+      localStorage.setItem("colorScheme", schemes[schemeIndex]);
+    });
+    </script>
+  </body>
+</html>
+
