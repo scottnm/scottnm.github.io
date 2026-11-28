@@ -7,7 +7,7 @@
   <link href="https://scottnm.com/atomfeed.xml" rel="self"/>
   <link href="https://scottnm.com/"/>
   <icon>/site_images/icon/atomfeedicon.png</icon>
-  <updated>2026-11-08T10:42:54.782239-08:00</updated>
+  <updated>2026-11-27T21:47:12.139704-08:00</updated>
   <id>urn:uuid:bfae4b33-aa4e-48a6-96b7-09e66d905159</id>
   <author>
     <name>Scott Munro</name>
@@ -15,11 +15,52 @@
 
   <!-- FEED ENTRIES -->
   <entry>
+    <title>Molegato Jam: Purple's Birthday Bash</title>
+    <link href="https://www.scottnm.com/pages/2026_11_27_molegato_jam_purples_birthday_bash/2026_11_27_molegato_jam_purples_birthday_bash.html" />
+    <id>urn:uuid:5122eade-aa0a-425a-be9f-c6c641c745ff</id>
+    <updated>2026-11-27T21:47:12.139704-08:00</updated>
+    <summary>I made point-n-click gamejam game with a friend!</summary>
+    <content type="html"><![CDATA[<p>My friend and I entered in <a href="https://molegato.com/halloween-gamejam-2026/">Molegato's 2026 Halloween Game Jam</a>.</p>
+<p>The theme was "Evil Videogame Copy." Think "Sonic.exe", "Ben Drowned", "DDLC", etc.</p>
+<p>Our entry was titled "Purple's Birthday Bash!" It's a point-and-click game available to play online at <a href="https://bunnytooth.itch.io/purples-birthday-bash">itch.io</a>.</p>
+<p>I <em>think</em> the least buggy way to play is in your browser (oh, but don't maximize the window! it breaks some UI 🥲.)</p>
+<p>Enjoy! Like most of my game jam attempts, it's maybe 65-75% done, but you <em>can</em> play all the way from start to credits️ 🙂. </p>
+<details>
+    <summary>SPOILER: How to complete the game</summary>
+
+    <ul>
+        <li>Go to the living room and talk to Yellow.</li>
+        <li>Go to Yellow's room (Right Hallway) and collect the clown wig</li>
+        <li>Go to the living room and collect the red ball from the ballpit</li>
+        <li>Click the ball pit again to collect the mysterious pink fur</li>
+        <li>Go to the backyard and collect the apple in the tree.</li>
+        <li>Collect the flower from the bush in the backyard</li>
+        <li>Go to Green's room (Left Hallway)</li>
+        <li>Give Green the pink fur to collect Purple's bedroom key</li>
+        <li>Use the key on purple's bedroom door</li>
+        <li>Go into Purple's bedroom and open his closet</li>
+        <li>Click on the hole in the floor of Purple's bedroom</li>
+        <li>Click on the stairs to "escape" and exit</li>
+    </ul>
+    <p>Congrats you win!</p>
+</details>
+
+<hr />
+<p>All in all, it was a ton of fun to build. It was my first time building something in the Godot engine, and I found their tutorials, resources, and general engine-model pretty intuitive and easy to learn.</p>
+<p>Coming from a Unity-hobbyist background, it wasn't hard to bridge the gaps. </p>
+<p>The source is private mostly because there's not really any value in sharing it. It definitely reads like someone's first attempt at writing more than a 100 lines of GDScript.</p>
+<p>From a codebase perspective, my favorite little module was the "EventHub" system which seems to be a common enough pattern in Godot codebases to make <a href="https://docs.godotengine.org/en/stable/getting_started/step_by_step/signals.html">Godot signals</a> even more decoupled.</p>
+<p>My <em>least</em> favorite was the janky mouse-click-event system I implemented. I <em>tried</em> to build a composable system where the basic mouse click events could be easily dispatched to more custom handling scripts (which would own the game state of the entity being clicked.) But in practice, every new object added still felt like it had too many steps to just get to writing the click handling logic, and there were too many pits-of-failure where you might wire something up wrong, and things wouldn't quite work.</p>
+<p>Oh well. C'est la vie. This is how we learn 🙂. </p>
+<hr />
+<p>I definitely look forward to joining Molegato's next jam or just looking for another excuse to jam. It's always more work than I remember and more gratifying than I expect (even when things don't work out perfectly.)</p>]]></content>
+  </entry>
+  <entry>
     <title>Selected Excerpts: Etna</title>
     <link href="https://www.scottnm.com/pages/2026_11_08_selected_excerpts_etna/2026_11_08_selected_excerpts_etna.html" />
     <id>urn:uuid:1986a5a9-bcb5-47cb-bdfb-4a717b02d1b9</id>
     <updated>2026-11-08T10:42:54.782239-08:00</updated>
-    <summary></summary>
+    <summary>Highlighted passages and minor commentary from reading "Etna" by Paul Yoon</summary>
     <content type="html"><![CDATA[<p>I read <a href="https://app.thestorygraph.com/books/f42734cb-ce49-443d-bb41-cd3ba4d5a11e">"Etna"</a> by Paul Yoon.</p>
 <p>It's the story of a military dog finding his way home after the end of a war.</p>
 <p>I didn't take many notes (especially the middle bulk of the book), but recording what I've got for posterity.</p>
@@ -85,7 +126,7 @@ Then she adds: Don't be alone like me, Etna.<br/></p>
     <link href="https://www.scottnm.com/pages/2026_10_30_selected_excerpts_we_burned_so_bright/2026_10_30_selected_excerpts_we_burned_so_bright.html" />
     <id>urn:uuid:dd9a485d-fabc-4985-b624-8abf34f5cafc</id>
     <updated>2026-10-30T08:29:29.084253-07:00</updated>
-    <summary></summary>
+    <summary>Highlighted passages and minor commentary from reading "We Burned So Bright" by TJ Klune</summary>
     <content type="html"><![CDATA[<p>I read <a href="https://www.tjklunebooks.com/we-burned-so-bright">"We Burned So Bright"</a> by TJ Klune.</p>
 <p>It's a short book about an old married couple, Don and Rodney, grappling with regret, death, and loss at the end of the world.</p>
 <p>This post is kind of a bait-and-switch... I did not take many notes. Not because there was nothing worth remembering, but because I read most of the book in one-go and forgot to bring the sticky flags I use to bookmark passages.</p>
@@ -133,7 +174,7 @@ Then she adds: Don't be alone like me, Etna.<br/></p>
     <link href="https://www.scottnm.com/pages/2026_10_24_selected_excerpts_sabbath_as_resistance/2026_10_24_selected_excerpts_sabbath_as_resistance.html" />
     <id>urn:uuid:bccac899-aea5-4c3d-a3a9-06486678210b</id>
     <updated>2026-10-24T18:13:34.579976-07:00</updated>
-    <summary></summary>
+    <summary>Highlighted passages and minor commentary from reading "Sabbath as Resistance" by Walter Brueggemann</summary>
     <content type="html"><![CDATA[<p>I read <a href="https://app.thestorygraph.com/books/3f05ad79-d252-4cfb-bb39-14983dd962a8">"Sabbath as Resistance: Saying No to the Culture of Now"</a>
 by Walter Brueggemann.</p>
 <p>Here's a collection of things I highlighted or tagged in my first readthrough of the book.</p>
@@ -288,7 +329,7 @@ which is the reason I started reading it in the first place.</p>
     <link href="https://www.scottnm.com/pages/2026_10_18_selected_excerpts_hollywood_ending/2026_10_18_selected_excerpts_hollywood_ending.html" />
     <id>urn:uuid:a600a269-c530-45af-af4e-5d00a90a77c3</id>
     <updated>2026-10-18T13:46:31.963037-07:00</updated>
-    <summary>A list of things I highlighted from my first read through of John Green's "Hollywood, Ending"</summary>
+    <summary>Highlighted passages and minor commentary from reading "Hollywood, Ending" by John Green</summary>
     <content type="html"><![CDATA[<p>I read <a href="https://wikipedia.org/wiki/Hollywood,_Ending">"Hollywood, Ending"</a></p>
 <p>Here's a collection of things I highlighted or tagged in my first readthrough of the book.</p>
 <h2>Excerpts</h2>
@@ -401,11 +442,11 @@ The miracle of love is that Kai loved the Juniper he met in that Pittsburgh hote
 <p>?/5 - ?????</p>]]></content>
   </entry>
   <entry>
-    <title>Selected Excerpts: Four Thousand Weeks by Oliver Burkeman</title>
+    <title>Selected Excerpts: Four Thousand Weeks</title>
     <link href="https://www.scottnm.com/pages/2026_10_09_selected_excerpts_four_thousand_weeks_by_oliver_burkeman/2026_10_09_selected_excerpts_four_thousand_weeks_by_oliver_burkeman.html" />
     <id>urn:uuid:5dfe3cf8-a707-49e8-89fd-b270a62ea60a</id>
     <updated>2026-10-09T06:36:37.323359-07:00</updated>
-    <summary>A list of the things I highlighted from my first read through of Oliver Burkeman's "Four Thousand Weeks."</summary>
+    <summary>Highlighted passages and minor commentary from reading "Four Thousand Weeks" by Oliver Burkeman</summary>
     <content type="html"><![CDATA[<p>I read <a href="https://wikipedia.org/wiki/Four_Thousand_Weeks%3A_Time_Management_for_Mortals">"Four Thousand Weeks"</a> by Oliver Burkeman. </p>
 <p>I have to return the book to the library soon, so this page collects the excerpts I highlighted (and sometimes annotated!)</p>
 <h2>Summary</h2>
